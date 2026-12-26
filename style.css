@@ -12,11 +12,25 @@ body {
 }
 
 /* robot, button and joke stacked in one column */
-main { width: min(100%, 36rem); display: grid; justify-items: center; gap: 1.5rem; }
+main {
+   width: min(100%, 36rem); 
+   display: grid;
+   justify-items: center; 
+   gap: 1.5rem; 
+  }
 
-img { max-width: 100%; max-height: 60vh; object-fit: contain; }
+img {
+   max-width: 100%;
+   max-height: 60vh; 
+   object-fit: contain;
+   }
 /* order: 1 puts the joke under the button */
-p { font-size: 1.25rem; line-height: 1.5; min-height: 4em; order: 1; }
+p { 
+  font-size: 1.25rem; 
+  line-height: 1.5; 
+  min-height: 4em; 
+  order: 1; 
+}
 
 /* the pink button */
 button {
@@ -29,5 +43,11 @@ button {
   color: #fff;
   cursor: pointer;
 }
-button:focus-visible { outline: 3px solid #10202b; outline-offset: 3px; }
-button:disabled { opacity: 0.5; cursor: wait; }
+button:focus-visible { 
+   outline: 3px solid #10202b;
+   outline-offset: 3px; 
+  }
+button:disabled {
+   opacity: 0.5; 
+   cursor: wait; 
+  }
